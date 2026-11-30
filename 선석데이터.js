@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-11-30T17:00",
+   "fetchedAt": "2026-11-30T18:00",
    "count": 69,
    "rows": [
     {
@@ -907,7 +907,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-11-30T17:00",
+   "fetchedAt": "2026-11-30T18:00",
    "count": 118,
    "rows": [
     {
@@ -1020,8 +1020,8 @@ window.BERTH_DATA = {
      "vvd": "KPRG-22",
      "voyage": "KPRG-22",
      "berth": "3",
-     "eta": "2026-11-30T23:00",
-     "etd": "2026-12-01T20:00",
+     "eta": "2026-12-01T01:00",
+     "etd": "2026-12-01T22:00",
      "closing": "2026-11-29T08:00",
      "vessel": "PROGRESS",
      "line": "KMD",
@@ -1033,8 +1033,8 @@ window.BERTH_DATA = {
      "vvd": "HASR-20",
      "voyage": "HASR-20",
      "berth": "4",
-     "eta": "2026-12-01T00:00",
-     "etd": "2026-12-01T23:00",
+     "eta": "2026-12-01T01:00",
+     "etd": "2026-12-02T00:00",
      "closing": "2026-11-30T13:00",
      "vessel": "HEUNG-A SARAH",
      "line": "HAS",
@@ -1145,19 +1145,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-HAKT-30",
-     "terminal": "신선대",
-     "vvd": "HAKT-30",
-     "voyage": "HAKT-30",
-     "berth": "3",
-     "eta": "2026-12-01T21:00",
-     "etd": "2026-12-02T18:00",
-     "closing": "2026-12-01T11:00",
-     "vessel": "HEUNG-A AKITA",
-     "line": "HAS",
-     "state": "예정"
-    },
-    {
      "id": "BP-SPYO-34",
      "terminal": "감만",
      "vvd": "SPYO-34",
@@ -1171,15 +1158,15 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-HAHM-15",
+     "id": "BP-HAKT-30",
      "terminal": "신선대",
-     "vvd": "HAHM-15",
-     "voyage": "HAHM-15",
-     "berth": "4",
-     "eta": "2026-12-02T00:00",
-     "etd": "2026-12-03T05:00",
-     "closing": "2026-12-01T14:00",
-     "vessel": "HEUNG-A HOCHIMINH",
+     "vvd": "HAKT-30",
+     "voyage": "HAKT-30",
+     "berth": "3",
+     "eta": "2026-12-01T23:00",
+     "etd": "2026-12-02T20:00",
+     "closing": "2026-12-01T13:00",
+     "vessel": "HEUNG-A AKITA",
      "line": "HAS",
      "state": "예정"
     },
@@ -1194,6 +1181,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-01T15:00",
      "vessel": "HANSUNG WEIHAI",
      "line": "SKR",
+     "state": "예정"
+    },
+    {
+     "id": "BP-HAHM-15",
+     "terminal": "신선대",
+     "vvd": "HAHM-15",
+     "voyage": "HAHM-15",
+     "berth": "4",
+     "eta": "2026-12-02T01:00",
+     "etd": "2026-12-03T06:00",
+     "closing": "2026-12-01T15:00",
+     "vessel": "HEUNG-A HOCHIMINH",
+     "line": "HAS",
      "state": "예정"
     },
     {
@@ -1275,19 +1275,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-DPPA-47",
-     "terminal": "신선대",
-     "vvd": "DPPA-47",
-     "voyage": "DPPA-47",
-     "berth": "2",
-     "eta": "2026-12-02T18:00",
-     "etd": "2026-12-03T15:00",
-     "closing": "2026-12-02T08:00",
-     "vessel": "PEGASUS PETA",
-     "line": "DYS",
-     "state": "예정"
-    },
-    {
      "id": "BP-OSVY-47",
      "terminal": "신선대",
      "vvd": "OSVY-47",
@@ -1298,6 +1285,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-02T08:00",
      "vessel": "OSAKA VOYAGER",
      "line": "SKR",
+     "state": "예정"
+    },
+    {
+     "id": "BP-DPPA-47",
+     "terminal": "신선대",
+     "vvd": "DPPA-47",
+     "voyage": "DPPA-47",
+     "berth": "2",
+     "eta": "2026-12-02T18:00",
+     "etd": "2026-12-03T15:00",
+     "closing": "2026-12-02T08:00",
+     "vessel": "PEGASUS PETA",
+     "line": "DYS",
      "state": "예정"
     },
     {
@@ -1314,19 +1314,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-SWPC-41",
-     "terminal": "신선대",
-     "vvd": "SWPC-41",
-     "voyage": "SWPC-41",
-     "berth": "3",
-     "eta": "2026-12-02T19:00",
-     "etd": "2026-12-04T00:00",
-     "closing": "2026-12-02T09:00",
-     "vessel": "SAWASDEE PACIFIC",
-     "line": "SKR",
-     "state": "예정"
-    },
-    {
      "id": "BP-ATSH-34",
      "terminal": "감만",
      "vvd": "ATSH-34",
@@ -1336,6 +1323,19 @@ window.BERTH_DATA = {
      "etd": "2026-12-03T09:00",
      "closing": "2026-12-02T10:00",
      "vessel": "ATLANTIC SOUTH",
+     "line": "SKR",
+     "state": "예정"
+    },
+    {
+     "id": "BP-SWPC-41",
+     "terminal": "신선대",
+     "vvd": "SWPC-41",
+     "voyage": "SWPC-41",
+     "berth": "3",
+     "eta": "2026-12-02T21:00",
+     "etd": "2026-12-04T02:00",
+     "closing": "2026-12-02T11:00",
+     "vessel": "SAWASDEE PACIFIC",
      "line": "SKR",
      "state": "예정"
     },
@@ -1366,6 +1366,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-KKSG-11",
+     "terminal": "감만",
+     "vvd": "KKSG-11",
+     "voyage": "KKSG-11",
+     "berth": "7",
+     "eta": "2026-12-03T05:00",
+     "etd": "2026-12-04T00:00",
+     "closing": "2026-12-02T19:00",
+     "vessel": "KMTC SINGAPORE",
+     "line": "KMD",
+     "state": "예정"
+    },
+    {
      "id": "BP-FTLX-36",
      "terminal": "감만",
      "vvd": "FTLX-36",
@@ -1384,24 +1397,11 @@ window.BERTH_DATA = {
      "vvd": "DPGL-6",
      "voyage": "DPGL-6",
      "berth": "4",
-     "eta": "2026-12-03T06:00",
-     "etd": "2026-12-04T05:00",
-     "closing": "2026-12-02T20:00",
+     "eta": "2026-12-03T07:00",
+     "etd": "2026-12-04T06:00",
+     "closing": "2026-12-02T21:00",
      "vessel": "PEGASUS GLORY",
      "line": "DYS",
-     "state": "예정"
-    },
-    {
-     "id": "BP-KKSG-11",
-     "terminal": "감만",
-     "vvd": "KKSG-11",
-     "voyage": "KKSG-11",
-     "berth": "7",
-     "eta": "2026-12-03T06:00",
-     "etd": "2026-12-04T01:00",
-     "closing": "2026-12-02T20:00",
-     "vessel": "KMTC SINGAPORE",
-     "line": "KMD",
      "state": "예정"
     },
     {
@@ -1540,9 +1540,9 @@ window.BERTH_DATA = {
      "vvd": "DJVS-12",
      "voyage": "DJVS-12",
      "berth": "3",
-     "eta": "2026-12-04T01:00",
-     "etd": "2026-12-04T17:00",
-     "closing": "2026-12-03T15:00",
+     "eta": "2026-12-04T03:00",
+     "etd": "2026-12-04T19:00",
+     "closing": "2026-12-03T17:00",
      "vessel": "DONGJIN VENUS",
      "line": "DJS",
      "state": "예정"
