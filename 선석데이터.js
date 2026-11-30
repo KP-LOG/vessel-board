@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-11-30T15:00",
+   "fetchedAt": "2026-11-30T16:00",
    "count": 69,
    "rows": [
     {
@@ -501,19 +501,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "HK-CKSF44",
-     "terminal": "허치슨",
-     "vvd": "CKSF44",
-     "voyage": "",
-     "berth": "2",
-     "eta": "2026-12-07T01:00",
-     "etd": "2026-12-07T18:00",
-     "closing": "2026-12-06T15:00",
-     "vessel": "SKY FLOWER",
-     "line": "CKL",
-     "state": "예정"
-    },
-    {
      "id": "HK-KSCV39",
      "terminal": "허치슨",
      "vvd": "KSCV39",
@@ -692,6 +679,19 @@ window.BERTH_DATA = {
      "etd": "2026-12-08T23:00",
      "closing": "2026-12-06T00:00",
      "vessel": "PROVIDENT",
+     "line": "CKL",
+     "state": "예정"
+    },
+    {
+     "id": "HK-CKSF44",
+     "terminal": "허치슨",
+     "vvd": "CKSF44",
+     "voyage": "",
+     "berth": "2",
+     "eta": "2026-12-08T16:00",
+     "etd": "2026-12-09T12:00",
+     "closing": "2026-12-08T06:00",
+     "vessel": "SKY FLOWER",
      "line": "CKL",
      "state": "예정"
     },
@@ -907,7 +907,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-11-30T15:00",
+   "fetchedAt": "2026-11-30T16:00",
    "count": 118,
    "rows": [
     {
@@ -999,7 +999,7 @@ window.BERTH_DATA = {
      "closing": "2026-11-28T09:00",
      "vessel": "POS SHANGHAI",
      "line": "POL",
-     "state": "예정"
+     "state": "접안중"
     },
     {
      "id": "BP-EYNT-29",
@@ -1048,7 +1048,7 @@ window.BERTH_DATA = {
      "berth": "7",
      "eta": "2026-12-01T02:00",
      "etd": "2026-12-02T03:00",
-     "closing": "2026-11-30T16:00",
+     "closing": "2026-11-30T15:00",
      "vessel": "WAN HAI 522",
      "line": "WHL",
      "state": "예정"
@@ -1145,19 +1145,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-AKTR-40",
-     "terminal": "신선대",
-     "vvd": "AKTR-40",
-     "voyage": "AKTR-40",
-     "berth": "3",
-     "eta": "2026-12-01T21:00",
-     "etd": "2026-12-02T17:00",
-     "closing": "2026-12-01T11:00",
-     "vessel": "AKITA TRADER",
-     "line": "SKR",
-     "state": "예정"
-    },
-    {
      "id": "BP-HAKT-30",
      "terminal": "신선대",
      "vvd": "HAKT-30",
@@ -1249,16 +1236,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-ANBM-2",
+     "id": "BP-GNZA-9",
      "terminal": "감만",
-     "vvd": "ANBM-2",
-     "voyage": "ANBM-2",
+     "vvd": "GNZA-9",
+     "voyage": "GNZA-9",
      "berth": "7",
      "eta": "2026-12-02T13:00",
-     "etd": "2026-12-03T06:00",
+     "etd": "2026-12-03T13:00",
      "closing": "2026-12-02T03:00",
-     "vessel": "ANITTA BHUM",
-     "line": "RCL",
+     "vessel": "TS GUANGZHOU",
+     "line": "TSL",
      "state": "예정"
     },
     {
@@ -1275,16 +1262,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-GNZA-9",
-     "terminal": "감만",
-     "vvd": "GNZA-9",
-     "voyage": "GNZA-9",
-     "berth": "6",
-     "eta": "2026-12-02T17:00",
-     "etd": "2026-12-03T17:00",
-     "closing": "2026-12-02T07:00",
-     "vessel": "TS GUANGZHOU",
-     "line": "TSL",
+     "id": "BP-OSVY-47",
+     "terminal": "신선대",
+     "vvd": "OSVY-47",
+     "voyage": "OSVY-47",
+     "berth": "3",
+     "eta": "2026-12-02T18:00",
+     "etd": "2026-12-03T10:00",
+     "closing": "2026-12-02T08:00",
+     "vessel": "OSAKA VOYAGER",
+     "line": "SKR",
      "state": "예정"
     },
     {
@@ -1301,16 +1288,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-OSVY-47",
-     "terminal": "신선대",
-     "vvd": "OSVY-47",
-     "voyage": "OSVY-47",
-     "berth": "3",
+     "id": "BP-JOHA-4",
+     "terminal": "감만",
+     "vvd": "JOHA-4",
+     "voyage": "JOHA-4",
+     "berth": "6",
      "eta": "2026-12-02T18:00",
-     "etd": "2026-12-03T10:00",
+     "etd": "2026-12-03T14:00",
      "closing": "2026-12-02T08:00",
-     "vessel": "OSAKA VOYAGER",
-     "line": "SKR",
+     "vessel": "TS JOHOR",
+     "line": "TSL",
      "state": "예정"
     },
     {
@@ -1366,6 +1353,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-AKTR-40",
+     "terminal": "신선대",
+     "vvd": "AKTR-40",
+     "voyage": "AKTR-40",
+     "berth": "3",
+     "eta": "2026-12-03T01:00",
+     "etd": "2026-12-03T21:00",
+     "closing": "2026-12-02T15:00",
+     "vessel": "AKITA TRADER",
+     "line": "SKR",
+     "state": "예정"
+    },
+    {
      "id": "BP-HKEP-88",
      "terminal": "신선대",
      "vvd": "HKEP-88",
@@ -1379,16 +1379,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-KKSG-11",
+     "id": "BP-FTLX-36",
      "terminal": "감만",
-     "vvd": "KKSG-11",
-     "voyage": "KKSG-11",
+     "vvd": "FTLX-36",
+     "voyage": "FTLX-36",
      "berth": "8",
      "eta": "2026-12-03T05:00",
-     "etd": "2026-12-03T21:00",
+     "etd": "2026-12-04T01:00",
      "closing": "2026-12-02T19:00",
-     "vessel": "KMTC SINGAPORE",
-     "line": "KMD",
+     "vessel": "FU TU LIAN XING",
+     "line": "SIT",
      "state": "예정"
     },
     {
@@ -1405,29 +1405,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-JOHA-4",
+     "id": "BP-KKSG-11",
      "terminal": "감만",
-     "vvd": "JOHA-4",
-     "voyage": "JOHA-4",
+     "vvd": "KKSG-11",
+     "voyage": "KKSG-11",
      "berth": "7",
-     "eta": "2026-12-03T08:00",
-     "etd": "2026-12-04T04:00",
-     "closing": "2026-12-02T22:00",
-     "vessel": "TS JOHOR",
-     "line": "TSL",
-     "state": "예정"
-    },
-    {
-     "id": "BP-DJFT-51",
-     "terminal": "감만",
-     "vvd": "DJFT-51",
-     "voyage": "DJFT-51",
-     "berth": "7",
-     "eta": "2026-12-03T08:00",
-     "etd": "2026-12-03T14:00",
-     "closing": "2026-12-02T22:00",
-     "vessel": "DONGJIN FORTUNE",
-     "line": "DJS",
+     "eta": "2026-12-03T06:00",
+     "etd": "2026-12-04T01:00",
+     "closing": "2026-12-02T20:00",
+     "vessel": "KMTC SINGAPORE",
+     "line": "KMD",
      "state": "예정"
     },
     {
@@ -1444,16 +1431,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-FTLX-36",
+     "id": "BP-PVIC-45",
      "terminal": "감만",
-     "vvd": "FTLX-36",
-     "voyage": "FTLX-36",
+     "vvd": "PVIC-45",
+     "voyage": "PVIC-45",
      "berth": "8",
      "eta": "2026-12-03T11:00",
-     "etd": "2026-12-04T00:00",
+     "etd": "2026-12-04T08:00",
      "closing": "2026-12-03T01:00",
-     "vessel": "FU TU LIAN XING",
-     "line": "SIT",
+     "vessel": "PANCON VICTORY",
+     "line": "PCL",
      "state": "예정"
     },
     {
@@ -1470,16 +1457,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-PSDF-1",
+     "id": "BP-DJFT-51",
      "terminal": "감만",
-     "vvd": "PSDF-1",
-     "voyage": "PSDF-1",
+     "vvd": "DJFT-51",
+     "voyage": "DJFT-51",
      "berth": "7",
      "eta": "2026-12-03T14:00",
-     "etd": "2026-12-03T23:00",
+     "etd": "2026-12-03T20:00",
      "closing": "2026-12-03T04:00",
      "vessel": "DONGJIN FORTUNE",
-     "line": "PAN",
+     "line": "DJS",
      "state": "예정"
     },
     {
@@ -1540,11 +1527,24 @@ window.BERTH_DATA = {
      "vvd": "EADL-35",
      "voyage": "EADL-35",
      "berth": "6",
-     "eta": "2026-12-03T19:00",
-     "etd": "2026-12-04T18:00",
-     "closing": "2026-12-03T09:00",
+     "eta": "2026-12-03T18:00",
+     "etd": "2026-12-04T17:00",
+     "closing": "2026-12-03T08:00",
      "vessel": "EASLINE DALIAN",
      "line": "EAS",
+     "state": "예정"
+    },
+    {
+     "id": "BP-PSDF-1",
+     "terminal": "감만",
+     "vvd": "PSDF-1",
+     "voyage": "PSDF-1",
+     "berth": "7",
+     "eta": "2026-12-03T20:00",
+     "etd": "2026-12-04T05:00",
+     "closing": "2026-12-03T10:00",
+     "vessel": "DONGJIN FORTUNE",
+     "line": "PAN",
      "state": "예정"
     },
     {
@@ -1561,55 +1561,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-PSUC-41",
+     "id": "BP-ANBM-2",
      "terminal": "감만",
-     "vvd": "PSUC-41",
-     "voyage": "PSUC-41",
-     "berth": "8",
-     "eta": "2026-12-03T22:00",
-     "etd": "2026-12-04T15:00",
-     "closing": "2026-12-03T12:00",
-     "vessel": "PANCON SUCCESS",
-     "line": "PCL",
-     "state": "예정"
-    },
-    {
-     "id": "BP-PVIC-45",
-     "terminal": "감만",
-     "vvd": "PVIC-45",
-     "voyage": "PVIC-45",
+     "vvd": "ANBM-2",
+     "voyage": "ANBM-2",
      "berth": "7",
-     "eta": "2026-12-04T01:00",
-     "etd": "2026-12-04T22:00",
-     "closing": "2026-12-03T15:00",
-     "vessel": "PANCON VICTORY",
-     "line": "PCL",
-     "state": "예정"
-    },
-    {
-     "id": "BP-EAOS-43",
-     "terminal": "감만",
-     "vvd": "EAOS-43",
-     "voyage": "EAOS-43",
-     "berth": "8",
-     "eta": "2026-12-04T01:00",
-     "etd": "2026-12-05T00:00",
-     "closing": "2026-12-03T15:00",
-     "vessel": "EASLINE OSAKA",
-     "line": "EAS",
-     "state": "예정"
-    },
-    {
-     "id": "BP-ZWYS-45",
-     "terminal": "감만",
-     "vvd": "ZWYS-45",
-     "voyage": "ZWYS-45",
-     "berth": "7",
-     "eta": "2026-12-04T06:00",
-     "etd": "2026-12-05T01:00",
-     "closing": "2026-12-03T20:00",
-     "vessel": "ZHONG WAI YUN SHENZHEN",
-     "line": "SNL",
+     "eta": "2026-12-04T03:00",
+     "etd": "2026-12-04T20:00",
+     "closing": "2026-12-03T17:00",
+     "vessel": "ANITTA BHUM",
+     "line": "RCL",
      "state": "예정"
     },
     {
@@ -1623,6 +1584,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-03T21:00",
      "vessel": "TOYAMA TRADER",
      "line": "SKR",
+     "state": "예정"
+    },
+    {
+     "id": "BP-ITAC-9",
+     "terminal": "감만",
+     "vvd": "ITAC-9",
+     "voyage": "ITAC-9",
+     "berth": "7",
+     "eta": "2026-12-04T07:00",
+     "etd": "2026-12-05T07:00",
+     "closing": "2026-12-03T21:00",
+     "vessel": "INTERASIA TACTIC",
+     "line": "IAL",
      "state": "예정"
     },
     {
@@ -1652,6 +1626,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-PSUC-41",
+     "terminal": "감만",
+     "vvd": "PSUC-41",
+     "voyage": "PSUC-41",
+     "berth": "8",
+     "eta": "2026-12-04T10:00",
+     "etd": "2026-12-05T03:00",
+     "closing": "2026-12-04T00:00",
+     "vessel": "PANCON SUCCESS",
+     "line": "PCL",
+     "state": "예정"
+    },
+    {
      "id": "BP-JHYA-40",
      "terminal": "신선대",
      "vvd": "JHYA-40",
@@ -1678,19 +1665,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-SWCP-14",
-     "terminal": "신선대",
-     "vvd": "SWCP-14",
-     "voyage": "SWCP-14",
-     "berth": "1",
-     "eta": "2026-12-04T16:00",
-     "etd": "2026-12-05T11:00",
-     "closing": "2026-12-04T06:00",
-     "vessel": "SAWASDEE CAPELLA",
-     "line": "SKR",
-     "state": "예정"
-    },
-    {
      "id": "BP-NSSK-22",
      "terminal": "신선대",
      "vvd": "NSSK-22",
@@ -1704,42 +1678,55 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-SWCP-14",
+     "terminal": "신선대",
+     "vvd": "SWCP-14",
+     "voyage": "SWCP-14",
+     "berth": "1",
+     "eta": "2026-12-04T16:00",
+     "etd": "2026-12-05T11:00",
+     "closing": "2026-12-04T06:00",
+     "vessel": "SAWASDEE CAPELLA",
+     "line": "SKR",
+     "state": "예정"
+    },
+    {
      "id": "BP-JIOY-39",
      "terminal": "감만",
      "vvd": "JIOY-39",
      "voyage": "JIOY-39",
-     "berth": "8",
+     "berth": "6",
      "eta": "2026-12-04T17:00",
-     "etd": "2026-12-05T06:00",
+     "etd": "2026-12-05T07:00",
      "closing": "2026-12-04T07:00",
      "vessel": "JI YONG",
      "line": "POL",
      "state": "예정"
     },
     {
-     "id": "BP-ZWYN-44",
+     "id": "BP-ZWYS-45",
      "terminal": "감만",
-     "vvd": "ZWYN-44",
-     "voyage": "ZWYN-44",
-     "berth": "6",
-     "eta": "2026-12-04T20:00",
-     "etd": "2026-12-05T14:00",
-     "closing": "2026-12-04T10:00",
-     "vessel": "ZHONG WAI YUN NINGBO",
+     "vvd": "ZWYS-45",
+     "voyage": "ZWYS-45",
+     "berth": "8",
+     "eta": "2026-12-04T18:00",
+     "etd": "2026-12-05T13:00",
+     "closing": "2026-12-04T08:00",
+     "vessel": "ZHONG WAI YUN SHENZHEN",
      "line": "SNL",
      "state": "예정"
     },
     {
-     "id": "BP-TSGJ-18",
+     "id": "BP-EAOS-43",
      "terminal": "감만",
-     "vvd": "TSGJ-18",
-     "voyage": "TSGJ-18",
+     "vvd": "EAOS-43",
+     "voyage": "EAOS-43",
      "berth": "7",
-     "eta": "2026-12-04T21:00",
-     "etd": "2026-12-05T06:00",
-     "closing": "2026-12-04T11:00",
-     "vessel": "TANG SHAN GANG JI 1",
-     "line": "HHS",
+     "eta": "2026-12-04T23:00",
+     "etd": "2026-12-05T22:00",
+     "closing": "2026-12-04T13:00",
+     "vessel": "EASLINE OSAKA",
+     "line": "EAS",
      "state": "예정"
     },
     {
@@ -1753,6 +1740,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-04T14:00",
      "vessel": "LAUTOKA CHIEF",
      "line": "WSL",
+     "state": "예정"
+    },
+    {
+     "id": "BP-ZWYN-44",
+     "terminal": "감만",
+     "vvd": "ZWYN-44",
+     "voyage": "ZWYN-44",
+     "berth": "8",
+     "eta": "2026-12-05T00:00",
+     "etd": "2026-12-05T18:00",
+     "closing": "2026-12-04T14:00",
+     "vessel": "ZHONG WAI YUN NINGBO",
+     "line": "SNL",
      "state": "예정"
     },
     {
@@ -1795,19 +1795,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-STED-2",
-     "terminal": "감만",
-     "vvd": "STED-2",
-     "voyage": "STED-2",
-     "berth": "6",
-     "eta": "2026-12-05T03:00",
-     "etd": "2026-12-05T16:00",
-     "closing": "2026-12-04T17:00",
-     "vessel": "SITC SHENGDE",
-     "line": "SIT",
-     "state": "예정"
-    },
-    {
      "id": "BP-NSVY-48",
      "terminal": "신선대",
      "vvd": "NSVY-48",
@@ -1818,19 +1805,6 @@ window.BERTH_DATA = {
      "closing": "2026-12-04T19:00",
      "vessel": "STAR VOYAGER",
      "line": "NSL",
-     "state": "예정"
-    },
-    {
-     "id": "BP-EYNT-30",
-     "terminal": "감만",
-     "vvd": "EYNT-30",
-     "voyage": "EYNT-30",
-     "berth": "8",
-     "eta": "2026-12-05T05:00",
-     "etd": "2026-12-06T04:00",
-     "closing": "2026-12-04T19:00",
-     "vessel": "EASLINE YANTAI",
-     "line": "EAS",
      "state": "예정"
     },
     {
@@ -1847,6 +1821,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-STED-2",
+     "terminal": "감만",
+     "vvd": "STED-2",
+     "voyage": "STED-2",
+     "berth": "6",
+     "eta": "2026-12-05T09:00",
+     "etd": "2026-12-05T22:00",
+     "closing": "2026-12-04T23:00",
+     "vessel": "SITC SHENGDE",
+     "line": "SIT",
+     "state": "예정"
+    },
+    {
      "id": "BP-KRHR-11",
      "terminal": "감만",
      "vvd": "KRHR-11",
@@ -1857,19 +1844,6 @@ window.BERTH_DATA = {
      "closing": "2026-12-04T23:00",
      "vessel": "XIANG YUAN HE RUN",
      "line": "KRC",
-     "state": "예정"
-    },
-    {
-     "id": "BP-IELV-11",
-     "terminal": "감만",
-     "vvd": "IELV-11",
-     "voyage": "IELV-11",
-     "berth": "8",
-     "eta": "2026-12-05T11:00",
-     "etd": "2026-12-06T13:00",
-     "closing": "2026-12-05T01:00",
-     "vessel": "INTERASIA ELEVATE",
-     "line": "IAL",
      "state": "예정"
     },
     {
@@ -1899,16 +1873,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-ZGHZ-1",
+     "id": "BP-IELV-11",
      "terminal": "감만",
-     "vvd": "ZGHZ-1",
-     "voyage": "ZGHZ-1",
-     "berth": "6",
-     "eta": "2026-12-05T18:00",
-     "etd": "2026-12-07T01:00",
-     "closing": "2026-12-05T08:00",
-     "vessel": "ZHONG GU HANG ZHOU",
-     "line": "TSL",
+     "vvd": "IELV-11",
+     "voyage": "IELV-11",
+     "berth": "8",
+     "eta": "2026-12-05T20:00",
+     "etd": "2026-12-06T22:00",
+     "closing": "2026-12-05T10:00",
+     "vessel": "INTERASIA ELEVATE",
+     "line": "IAL",
      "state": "예정"
     },
     {
@@ -2029,6 +2003,32 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-ZGHZ-1",
+     "terminal": "감만",
+     "vvd": "ZGHZ-1",
+     "voyage": "ZGHZ-1",
+     "berth": "7",
+     "eta": "2026-12-06T00:00",
+     "etd": "2026-12-07T07:00",
+     "closing": "2026-12-05T14:00",
+     "vessel": "ZHONG GU HANG ZHOU",
+     "line": "TSL",
+     "state": "예정"
+    },
+    {
+     "id": "BP-TSGJ-18",
+     "terminal": "감만",
+     "vvd": "TSGJ-18",
+     "voyage": "TSGJ-18",
+     "berth": "6",
+     "eta": "2026-12-06T01:00",
+     "etd": "2026-12-06T14:00",
+     "closing": "2026-12-05T15:00",
+     "vessel": "TANG SHAN GANG JI 1",
+     "line": "HHS",
+     "state": "예정"
+    },
+    {
      "id": "BP-NSCS-25",
      "terminal": "신선대",
      "vvd": "NSCS-25",
@@ -2046,25 +2046,12 @@ window.BERTH_DATA = {
      "terminal": "감만",
      "vvd": "PCTJ-54",
      "voyage": "PCTJ-54",
-     "berth": "7",
+     "berth": "6",
      "eta": "2026-12-06T02:00",
      "etd": "2026-12-06T14:00",
      "closing": "2026-12-05T16:00",
      "vessel": "PACIFIC TIANJIN",
      "line": "HAS",
-     "state": "예정"
-    },
-    {
-     "id": "BP-ITAC-9",
-     "terminal": "감만",
-     "vvd": "ITAC-9",
-     "voyage": "ITAC-9",
-     "berth": "7",
-     "eta": "2026-12-06T02:00",
-     "etd": "2026-12-07T02:00",
-     "closing": "2026-12-05T16:00",
-     "vessel": "INTERASIA TACTIC",
-     "line": "IAL",
      "state": "예정"
     },
     {
@@ -2077,19 +2064,6 @@ window.BERTH_DATA = {
      "etd": "2026-12-06T15:00",
      "closing": "2026-12-05T17:00",
      "vessel": "HAKATA VOYAGER",
-     "line": "SKR",
-     "state": "예정"
-    },
-    {
-     "id": "BP-YTTR-44",
-     "terminal": "감만",
-     "vvd": "YTTR-44",
-     "voyage": "YTTR-44",
-     "berth": "8",
-     "eta": "2026-12-06T09:00",
-     "etd": "2026-12-07T05:00",
-     "closing": "2026-12-05T23:00",
-     "vessel": "YANGTZE TRADER",
      "line": "SKR",
      "state": "예정"
     },
@@ -2120,11 +2094,24 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-YTTR-44",
+     "terminal": "감만",
+     "vvd": "YTTR-44",
+     "voyage": "YTTR-44",
+     "berth": "6",
+     "eta": "2026-12-06T17:00",
+     "etd": "2026-12-07T13:00",
+     "closing": "2026-12-06T07:00",
+     "vessel": "YANGTZE TRADER",
+     "line": "SKR",
+     "state": "예정"
+    },
+    {
      "id": "BP-STYC-7",
      "terminal": "감만",
      "vvd": "STYC-7",
      "voyage": "STYC-7",
-     "berth": "8",
+     "berth": "7",
      "eta": "2026-12-06T23:00",
      "etd": "2026-12-07T11:00",
      "closing": "2026-12-06T13:00",
@@ -2146,6 +2133,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-EYNT-30",
+     "terminal": "감만",
+     "vvd": "EYNT-30",
+     "voyage": "EYNT-30",
+     "berth": "6",
+     "eta": "2026-12-07T01:00",
+     "etd": "2026-12-08T00:00",
+     "closing": "2026-12-06T15:00",
+     "vessel": "EASLINE YANTAI",
+     "line": "EAS",
+     "state": "예정"
+    },
+    {
      "id": "BP-TLYC-1",
      "terminal": "감만",
      "vvd": "TLYC-1",
@@ -2159,19 +2159,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-AKTR-41",
-     "terminal": "신선대",
-     "vvd": "AKTR-41",
-     "voyage": "AKTR-41",
-     "berth": "2",
-     "eta": "2026-12-07T08:00",
-     "etd": "2026-12-08T04:00",
-     "closing": "2026-12-06T22:00",
-     "vessel": "AKITA TRADER",
-     "line": "SKR",
-     "state": "예정"
-    },
-    {
      "id": "BP-NBTD-21",
      "terminal": "신선대",
      "vvd": "NBTD-21",
@@ -2181,6 +2168,19 @@ window.BERTH_DATA = {
      "etd": "2026-12-08T05:00",
      "closing": "2026-12-06T22:00",
      "vessel": "NINGBO TRADER",
+     "line": "SKR",
+     "state": "예정"
+    },
+    {
+     "id": "BP-AKTR-41",
+     "terminal": "신선대",
+     "vvd": "AKTR-41",
+     "voyage": "AKTR-41",
+     "berth": "2",
+     "eta": "2026-12-07T08:00",
+     "etd": "2026-12-08T04:00",
+     "closing": "2026-12-06T22:00",
+     "vessel": "AKITA TRADER",
      "line": "SKR",
      "state": "예정"
     },
