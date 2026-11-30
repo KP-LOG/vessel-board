@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-11-30T08:26",
+   "fetchedAt": "2026-11-30T09:00",
    "count": 67,
    "rows": [
     {
@@ -881,7 +881,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-11-30T08:26",
+   "fetchedAt": "2026-11-30T09:00",
    "count": 118,
    "rows": [
     {
@@ -1015,16 +1015,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-TJBG-3",
+     "id": "BP-W522-1",
      "terminal": "감만",
-     "vvd": "TJBG-3",
-     "voyage": "TJBG-3",
+     "vvd": "W522-1",
+     "voyage": "W522-1",
      "berth": "7",
      "eta": "2026-12-01T02:00",
-     "etd": "2026-12-01T18:00",
+     "etd": "2026-12-02T02:00",
      "closing": "2026-11-30T16:00",
-     "vessel": "TIANJIN BRIDGE",
-     "line": "SKR",
+     "vessel": "WAN HAI 522",
+     "line": "WHL",
      "state": "예정"
     },
     {
@@ -1080,6 +1080,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-YCRT-11",
+     "terminal": "감만",
+     "vvd": "YCRT-11",
+     "voyage": "YCRT-11",
+     "berth": "6",
+     "eta": "2026-12-01T17:00",
+     "etd": "2026-12-02T15:00",
+     "closing": "2026-12-01T07:00",
+     "vessel": "YM CERTAINTY",
+     "line": "YML",
+     "state": "예정"
+    },
+    {
      "id": "BP-SWSI-33",
      "terminal": "신선대",
      "vvd": "SWSI-33",
@@ -1090,32 +1103,6 @@ window.BERTH_DATA = {
      "closing": "2026-12-01T08:00",
      "vessel": "SAWASDEE SIRIUS",
      "line": "SKR",
-     "state": "예정"
-    },
-    {
-     "id": "BP-W522-1",
-     "terminal": "감만",
-     "vvd": "W522-1",
-     "voyage": "W522-1",
-     "berth": "6",
-     "eta": "2026-12-01T18:00",
-     "etd": "2026-12-02T18:00",
-     "closing": "2026-12-01T08:00",
-     "vessel": "WAN HAI 522",
-     "line": "WHL",
-     "state": "예정"
-    },
-    {
-     "id": "BP-YCRT-11",
-     "terminal": "감만",
-     "vvd": "YCRT-11",
-     "voyage": "YCRT-11",
-     "berth": "7",
-     "eta": "2026-12-01T20:00",
-     "etd": "2026-12-02T18:00",
-     "closing": "2026-12-01T10:00",
-     "vessel": "YM CERTAINTY",
-     "line": "YML",
      "state": "예정"
     },
     {
@@ -1180,6 +1167,19 @@ window.BERTH_DATA = {
      "etd": "2026-12-03T07:00",
      "closing": "2026-12-01T15:00",
      "vessel": "SAWASDEE SUNRISE",
+     "line": "SKR",
+     "state": "예정"
+    },
+    {
+     "id": "BP-TJBG-3",
+     "terminal": "감만",
+     "vvd": "TJBG-3",
+     "voyage": "TJBG-3",
+     "berth": "7",
+     "eta": "2026-12-02T05:00",
+     "etd": "2026-12-02T21:00",
+     "closing": "2026-12-01T19:00",
+     "vessel": "TIANJIN BRIDGE",
      "line": "SKR",
      "state": "예정"
     },
