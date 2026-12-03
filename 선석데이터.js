@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-03T17:00",
+   "fetchedAt": "2026-12-03T18:00",
    "count": 65,
    "rows": [
     {
@@ -855,7 +855,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-03T17:00",
+   "fetchedAt": "2026-12-03T18:00",
    "count": 113,
    "rows": [
     {
@@ -1340,19 +1340,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-STED-2",
-     "terminal": "감만",
-     "vvd": "STED-2",
-     "voyage": "STED-2",
-     "berth": "8",
-     "eta": "2026-12-05T17:00",
-     "etd": "2026-12-06T11:00",
-     "closing": "2026-12-05T07:00",
-     "vessel": "SITC SHENGDE",
-     "line": "SIT",
-     "state": "예정"
-    },
-    {
      "id": "BP-DPGC-30",
      "terminal": "신선대",
      "vvd": "DPGC-30",
@@ -1389,6 +1376,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-05T13:00",
      "vessel": "PACIFIC BUSAN",
      "line": "HAS",
+     "state": "예정"
+    },
+    {
+     "id": "BP-STED-2",
+     "terminal": "감만",
+     "vvd": "STED-2",
+     "voyage": "STED-2",
+     "berth": "8",
+     "eta": "2026-12-05T23:00",
+     "etd": "2026-12-06T17:00",
+     "closing": "2026-12-05T13:00",
+     "vessel": "SITC SHENGDE",
+     "line": "SIT",
      "state": "예정"
     },
     {
