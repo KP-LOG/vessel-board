@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-07T08:28",
+   "fetchedAt": "2026-12-07T09:00",
    "count": 71,
    "rows": [
     {
@@ -933,7 +933,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-07T08:28",
+   "fetchedAt": "2026-12-07T09:00",
    "count": 113,
    "rows": [
     {
@@ -943,7 +943,7 @@ window.BERTH_DATA = {
      "voyage": "JKVY-10",
      "berth": "6",
      "eta": "2026-12-07T00:00",
-     "etd": "2026-12-08T01:00",
+     "etd": "2026-12-08T02:00",
      "closing": "2026-12-06T10:00",
      "vessel": "JAKARTA VOYAGER",
      "line": "SKR",
@@ -1132,19 +1132,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-UKBB-18",
-     "terminal": "감만",
-     "vvd": "UKBB-18",
-     "voyage": "UKBB-18",
-     "berth": "7",
-     "eta": "2026-12-08T13:00",
-     "etd": "2026-12-09T01:00",
-     "closing": "2026-12-08T03:00",
-     "vessel": "TS KOBE",
-     "line": "TSL",
-     "state": "예정"
-    },
-    {
      "id": "BP-TLYC-1",
      "terminal": "감만",
      "vvd": "TLYC-1",
@@ -1272,6 +1259,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-09T02:00",
      "vessel": "PROGRESS",
      "line": "KMD",
+     "state": "예정"
+    },
+    {
+     "id": "BP-UKBB-18",
+     "terminal": "감만",
+     "vvd": "UKBB-18",
+     "voyage": "UKBB-18",
+     "berth": "7",
+     "eta": "2026-12-09T13:00",
+     "etd": "2026-12-10T01:00",
+     "closing": "2026-12-09T03:00",
+     "vessel": "TS KOBE",
+     "line": "TSL",
      "state": "예정"
     },
     {
