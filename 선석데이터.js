@@ -3,14 +3,14 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-08T16:00",
+   "fetchedAt": "2026-12-08T17:00",
    "count": 70,
    "rows": [
     {
      "id": "HK-CLYH38",
      "terminal": "허치슨",
      "vvd": "CLYH38",
-     "voyage": "",
+     "voyage": "800E/801W",
      "berth": "3",
      "eta": "2026-12-08T04:00",
      "etd": "2026-12-09T01:00",
@@ -920,7 +920,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-08T16:00",
+   "fetchedAt": "2026-12-08T17:00",
    "count": 110,
    "rows": [
     {
@@ -930,7 +930,7 @@ window.BERTH_DATA = {
      "voyage": "NSRG-26",
      "berth": "2",
      "eta": "2026-12-08T04:00",
-     "etd": "2026-12-08T23:00",
+     "etd": "2026-12-09T02:00",
      "closing": "2026-12-07T17:00",
      "vessel": "STAR RANGER",
      "line": "NSL",
@@ -973,7 +973,7 @@ window.BERTH_DATA = {
      "closing": "2026-12-07T07:00",
      "vessel": "XIANG YUAN HE RUN",
      "line": "KRC",
-     "state": "접안중"
+     "state": "작업완료"
     },
     {
      "id": "BP-TLYC-1",
@@ -986,6 +986,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-07T21:00",
      "vessel": "YANCHENG PORT STAR",
      "line": "TCL",
+     "state": "예정"
+    },
+    {
+     "id": "BP-KPRG-23",
+     "terminal": "신선대",
+     "vvd": "KPRG-23",
+     "voyage": "KPRG-23",
+     "berth": "2",
+     "eta": "2026-12-09T08:00",
+     "etd": "2026-12-09T23:00",
+     "closing": "2026-12-08T22:00",
+     "vessel": "PROGRESS",
+     "line": "KMD",
      "state": "예정"
     },
     {
@@ -1037,19 +1050,6 @@ window.BERTH_DATA = {
      "etd": "2026-12-11T04:00",
      "closing": "2026-12-09T17:00",
      "vessel": "KMTC ULSAN",
-     "line": "KMD",
-     "state": "예정"
-    },
-    {
-     "id": "BP-KPRG-23",
-     "terminal": "신선대",
-     "vvd": "KPRG-23",
-     "voyage": "KPRG-23",
-     "berth": "2",
-     "eta": "2026-12-10T04:00",
-     "etd": "2026-12-10T18:00",
-     "closing": "2026-12-09T18:00",
-     "vessel": "PROGRESS",
      "line": "KMD",
      "state": "예정"
     },
