@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-08T12:00",
+   "fetchedAt": "2026-12-08T13:00",
    "count": 69,
    "rows": [
     {
@@ -907,7 +907,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-08T12:00",
+   "fetchedAt": "2026-12-08T13:00",
    "count": 108,
    "rows": [
     {
