@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-09T09:00",
+   "fetchedAt": "2026-12-09T09:10",
    "count": 71,
    "rows": [
     {
@@ -618,19 +618,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "HK-CKIR19",
-     "terminal": "허치슨",
-     "vvd": "CKIR19",
-     "voyage": "",
-     "berth": "감만1 A",
-     "eta": "2026-12-16T07:00",
-     "etd": "2026-12-16T23:00",
-     "closing": "2026-12-15T21:00",
-     "vessel": "SKY IRIS",
-     "line": "CKL",
-     "state": "예정"
-    },
-    {
      "id": "HK-KSDL46",
      "terminal": "허치슨",
      "vvd": "KSDL46",
@@ -735,19 +722,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "HK-CKTR22",
-     "terminal": "허치슨",
-     "vvd": "CKTR22",
-     "voyage": "",
-     "berth": "감만1 A",
-     "eta": "2026-12-17T19:00",
-     "etd": "2026-12-18T11:00",
-     "closing": "2026-12-17T09:00",
-     "vessel": "SKY TIARA",
-     "line": "CKL",
-     "state": "예정"
-    },
-    {
      "id": "HK-PSUN19",
      "terminal": "허치슨",
      "vvd": "PSUN19",
@@ -836,6 +810,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-18T03:00",
      "vessel": "FEI HONG DA 86",
      "line": "TSL",
+     "state": "예정"
+    },
+    {
+     "id": "HK-CKTR22",
+     "terminal": "허치슨",
+     "vvd": "CKTR22",
+     "voyage": "",
+     "berth": "3 B",
+     "eta": "2026-12-18T14:00",
+     "etd": "2026-12-19T10:00",
+     "closing": "2026-12-18T04:00",
+     "vessel": "SKY TIARA",
+     "line": "CKL",
      "state": "예정"
     },
     {
@@ -928,12 +915,25 @@ window.BERTH_DATA = {
      "vessel": "TY INCHEON",
      "line": "TYS",
      "state": "예정"
+    },
+    {
+     "id": "HK-CKIR19",
+     "terminal": "허치슨",
+     "vvd": "CKIR19",
+     "voyage": "",
+     "berth": "감만1 A",
+     "eta": "2026-12-19T21:00",
+     "etd": "2026-12-20T15:00",
+     "closing": "2026-12-19T11:00",
+     "vessel": "SKY IRIS",
+     "line": "CKL",
+     "state": "예정"
     }
    ]
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-09T09:00",
+   "fetchedAt": "2026-12-09T09:10",
    "count": 116,
    "rows": [
     {
@@ -955,8 +955,8 @@ window.BERTH_DATA = {
      "vvd": "NSSU-16",
      "voyage": "NSSU-16",
      "berth": "5",
-     "eta": "2026-12-09T20:00",
-     "etd": "2026-12-11T00:00",
+     "eta": "2026-12-09T18:00",
+     "etd": "2026-12-10T22:00",
      "closing": "2026-12-09T01:00",
      "vessel": "STARSHIP URSA",
      "line": "NSL",
