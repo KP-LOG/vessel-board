@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-14T08:29",
+   "fetchedAt": "2026-12-14T09:00",
    "count": 69,
    "rows": [
     {
@@ -51,9 +51,9 @@ window.BERTH_DATA = {
      "vvd": "APGY02",
      "voyage": "",
      "berth": "2",
-     "eta": "2026-12-14T13:00",
-     "etd": "2026-12-14T19:00",
-     "closing": "2026-12-14T03:00",
+     "eta": "2026-12-14T14:00",
+     "etd": "2026-12-14T22:00",
+     "closing": "2026-12-14T04:00",
      "vessel": "GANG YI 1",
      "line": "APS",
      "state": "접안중"
@@ -85,29 +85,29 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "HK-TYIC58",
-     "terminal": "허치슨",
-     "vvd": "TYIC58",
-     "voyage": "",
-     "berth": "2",
-     "eta": "2026-12-14T19:00",
-     "etd": "2026-12-15T05:00",
-     "closing": "2026-12-14T09:00",
-     "vessel": "TY INCHEON",
-     "line": "TYS",
-     "state": "예정"
-    },
-    {
      "id": "HK-CKP177",
      "terminal": "허치슨",
      "vvd": "CKP177",
      "voyage": "",
      "berth": "감만1 B",
-     "eta": "2026-12-14T21:00",
-     "etd": "2026-12-15T06:00",
-     "closing": "2026-12-14T11:00",
+     "eta": "2026-12-14T23:00",
+     "etd": "2026-12-15T11:00",
+     "closing": "2026-12-14T13:00",
      "vessel": "PACIFIC MONACO",
      "line": "CKL",
+     "state": "예정"
+    },
+    {
+     "id": "HK-TYIC58",
+     "terminal": "허치슨",
+     "vvd": "TYIC58",
+     "voyage": "",
+     "berth": "2",
+     "eta": "2026-12-14T23:00",
+     "etd": "2026-12-15T10:00",
+     "closing": "2026-12-14T13:00",
+     "vessel": "TY INCHEON",
+     "line": "TYS",
      "state": "예정"
     },
     {
@@ -121,19 +121,6 @@ window.BERTH_DATA = {
      "closing": "2026-12-14T14:00",
      "vessel": "COSCO FOS",
      "line": "COH",
-     "state": "예정"
-    },
-    {
-     "id": "HK-KKTP14",
-     "terminal": "허치슨",
-     "vvd": "KKTP14",
-     "voyage": "",
-     "berth": "2",
-     "eta": "2026-12-15T07:00",
-     "etd": "2026-12-16T12:00",
-     "closing": "2026-12-14T21:00",
-     "vessel": "KMTC TAIPEIS",
-     "line": "KMD",
      "state": "예정"
     },
     {
@@ -160,6 +147,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-14T22:00",
      "vessel": "PROSRICH",
      "line": "EAS",
+     "state": "예정"
+    },
+    {
+     "id": "HK-KKTP14",
+     "terminal": "허치슨",
+     "vvd": "KKTP14",
+     "voyage": "",
+     "berth": "2",
+     "eta": "2026-12-15T12:00",
+     "etd": "2026-12-16T16:00",
+     "closing": "2026-12-15T02:00",
+     "vessel": "KMTC TAIPEIS",
+     "line": "KMD",
      "state": "예정"
     },
     {
@@ -907,7 +907,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-14T08:29",
+   "fetchedAt": "2026-12-14T09:00",
    "count": 117,
    "rows": [
     {
