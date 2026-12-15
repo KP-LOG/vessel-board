@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-15T08:25",
+   "fetchedAt": "2026-12-15T09:00",
    "count": 70,
    "rows": [
     {
@@ -51,9 +51,9 @@ window.BERTH_DATA = {
      "vvd": "CKSM21",
      "voyage": "",
      "berth": "1",
-     "eta": "2026-12-15T13:00",
-     "etd": "2026-12-16T04:00",
-     "closing": "2026-12-15T03:00",
+     "eta": "2026-12-15T15:00",
+     "etd": "2026-12-16T05:00",
+     "closing": "2026-12-15T05:00",
      "vessel": "SKY MOON",
      "line": "CKL",
      "state": "접안중"
@@ -103,9 +103,9 @@ window.BERTH_DATA = {
      "vvd": "CLYH39",
      "voyage": "",
      "berth": "1",
-     "eta": "2026-12-16T06:00",
+     "eta": "2026-12-16T07:00",
      "etd": "2026-12-17T04:00",
-     "closing": "2026-12-15T20:00",
+     "closing": "2026-12-15T21:00",
      "vessel": "LING YUN HE",
      "line": "COH",
      "state": "예정"
@@ -920,7 +920,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-15T08:25",
+   "fetchedAt": "2026-12-15T09:00",
    "count": 119,
    "rows": [
     {
