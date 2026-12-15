@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-15T12:00",
+   "fetchedAt": "2026-12-15T13:00",
    "count": 67,
    "rows": [
     {
@@ -881,8 +881,8 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-15T12:00",
-   "count": 118,
+   "fetchedAt": "2026-12-15T13:00",
+   "count": 117,
    "rows": [
     {
      "id": "BP-DPGL-7",
@@ -1249,19 +1249,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-KKCN-1",
-     "terminal": "감만",
-     "vvd": "KKCN-1",
-     "voyage": "KKCN-1",
-     "berth": "7",
-     "eta": "2026-12-17T20:00",
-     "etd": "2026-12-18T12:00",
-     "closing": "2026-12-17T10:00",
-     "vessel": "KMTC CHENNAI",
-     "line": "KMD",
-     "state": "예정"
-    },
-    {
      "id": "BP-KRTZ-6",
      "terminal": "감만",
      "vvd": "KRTZ-6",
@@ -1272,6 +1259,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-17T10:00",
      "vessel": "TRANSIT ZMEINKA",
      "line": "KRC",
+     "state": "예정"
+    },
+    {
+     "id": "BP-KKCN-1",
+     "terminal": "감만",
+     "vvd": "KKCN-1",
+     "voyage": "KKCN-1",
+     "berth": "7",
+     "eta": "2026-12-17T20:00",
+     "etd": "2026-12-18T12:00",
+     "closing": "2026-12-17T10:00",
+     "vessel": "KMTC CHENNAI",
+     "line": "KMD",
      "state": "예정"
     },
     {
@@ -1405,19 +1405,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-DJVS-14",
-     "terminal": "신선대",
-     "vvd": "DJVS-14",
-     "voyage": "DJVS-14",
-     "berth": "2",
-     "eta": "2026-12-19T00:00",
-     "etd": "2026-12-19T17:00",
-     "closing": "2026-12-18T14:00",
-     "vessel": "DONGJIN VENUS",
-     "line": "DJS",
-     "state": "예정"
-    },
-    {
      "id": "BP-KBTR-21",
      "terminal": "신선대",
      "vvd": "KBTR-21",
@@ -1428,6 +1415,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-18T14:00",
      "vessel": "KOBE TRADER",
      "line": "SKR",
+     "state": "예정"
+    },
+    {
+     "id": "BP-DJVS-14",
+     "terminal": "신선대",
+     "vvd": "DJVS-14",
+     "voyage": "DJVS-14",
+     "berth": "2",
+     "eta": "2026-12-19T00:00",
+     "etd": "2026-12-19T17:00",
+     "closing": "2026-12-18T14:00",
+     "vessel": "DONGJIN VENUS",
+     "line": "DJS",
      "state": "예정"
     },
     {
@@ -1623,19 +1623,6 @@ window.BERTH_DATA = {
      "closing": "2026-12-18T23:00",
      "vessel": "KOTA GAYA",
      "line": "PIL",
-     "state": "예정"
-    },
-    {
-     "id": "BP-SHXX-1",
-     "terminal": "감만",
-     "vvd": "SHXX-1",
-     "voyage": "SHXX-1",
-     "berth": "6",
-     "eta": "2026-12-19T09:00",
-     "etd": "2026-12-19T12:00",
-     "closing": null,
-     "vessel": "XIN XIN HAI 2",
-     "line": "DWJ",
      "state": "예정"
     },
     {
