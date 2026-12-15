@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-15T09:00",
+   "fetchedAt": "2026-12-15T10:00",
    "count": 70,
    "rows": [
     {
@@ -254,16 +254,16 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "HK-DJFD87",
+     "id": "HK-KSCV40",
      "terminal": "허치슨",
-     "vvd": "DJFD87",
+     "vvd": "KSCV40",
      "voyage": "",
      "berth": "감만1 B",
-     "eta": "2026-12-18T07:00",
-     "etd": "2026-12-18T18:00",
-     "closing": "2026-12-17T21:00",
-     "vessel": "DONGJIN FIDES",
-     "line": "DJS",
+     "eta": "2026-12-18T10:00",
+     "etd": "2026-12-19T04:00",
+     "closing": "2026-12-18T00:00",
+     "vessel": "SUNNY CLOVER",
+     "line": "KMD",
      "state": "예정"
     },
     {
@@ -289,19 +289,6 @@ window.BERTH_DATA = {
      "etd": "2026-12-19T06:00",
      "closing": "2026-12-18T04:00",
      "vessel": "HONOR BRIGHT",
-     "line": "KMD",
-     "state": "예정"
-    },
-    {
-     "id": "HK-KSCV40",
-     "terminal": "허치슨",
-     "vvd": "KSCV40",
-     "voyage": "",
-     "berth": "감만1 B",
-     "eta": "2026-12-18T19:00",
-     "etd": "2026-12-19T12:00",
-     "closing": "2026-12-18T09:00",
-     "vessel": "SUNNY CLOVER",
      "line": "KMD",
      "state": "예정"
     },
@@ -342,6 +329,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-18T16:00",
      "vessel": "KMTC KEELUNG",
      "line": "KMD",
+     "state": "예정"
+    },
+    {
+     "id": "HK-DJFD87",
+     "terminal": "허치슨",
+     "vvd": "DJFD87",
+     "voyage": "",
+     "berth": "감만1 B",
+     "eta": "2026-12-19T07:00",
+     "etd": "2026-12-19T18:00",
+     "closing": "2026-12-18T21:00",
+     "vessel": "DONGJIN FIDES",
+     "line": "DJS",
      "state": "예정"
     },
     {
@@ -920,7 +920,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-15T09:00",
+   "fetchedAt": "2026-12-15T10:00",
    "count": 119,
    "rows": [
     {
@@ -2059,7 +2059,7 @@ window.BERTH_DATA = {
      "terminal": "감만",
      "vvd": "EHLA-1",
      "voyage": "EHLA-1",
-     "berth": "7",
+     "berth": "8",
      "eta": "2026-12-20T21:00",
      "etd": "2026-12-21T11:00",
      "closing": "2026-12-20T11:00",
@@ -2111,7 +2111,7 @@ window.BERTH_DATA = {
      "terminal": "신선대",
      "vvd": "LCVY-9",
      "voyage": "LCVY-9",
-     "berth": "5",
+     "berth": "4",
      "eta": "2026-12-21T07:00",
      "etd": "2026-12-22T12:00",
      "closing": "2026-12-20T21:00",
