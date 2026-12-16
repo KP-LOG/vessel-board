@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-16T12:00",
+   "fetchedAt": "2026-12-16T13:00",
    "count": 71,
    "rows": [
     {
@@ -13,7 +13,7 @@ window.BERTH_DATA = {
      "voyage": "2648W/2648W",
      "berth": "감만1 B",
      "eta": "2026-12-16T01:00",
-     "etd": "2026-12-16T15:00",
+     "etd": "2026-12-16T16:00",
      "closing": "2026-12-15T15:00",
      "vessel": "PACIFIC MONACO",
      "line": "CKL",
@@ -64,9 +64,9 @@ window.BERTH_DATA = {
      "vvd": "CKVS57",
      "voyage": "",
      "berth": "감만1 B",
-     "eta": "2026-12-16T17:00",
-     "etd": "2026-12-17T05:00",
-     "closing": "2026-12-16T07:00",
+     "eta": "2026-12-16T18:00",
+     "etd": "2026-12-17T07:00",
+     "closing": "2026-12-16T09:00",
      "vessel": "VICTORY STAR",
      "line": "CKL",
      "state": "접안중"
@@ -103,9 +103,9 @@ window.BERTH_DATA = {
      "vvd": "KKHM12",
      "voyage": "",
      "berth": "감만1",
-     "eta": "2026-12-17T07:00",
+     "eta": "2026-12-17T09:00",
      "etd": "2026-12-18T10:00",
-     "closing": "2026-12-16T21:00",
+     "closing": "2026-12-16T23:00",
      "vessel": "KMTC HOCHIMINH",
      "line": "KMD",
      "state": "접안중"
@@ -933,7 +933,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-16T12:00",
+   "fetchedAt": "2026-12-16T13:00",
    "count": 130,
    "rows": [
     {
