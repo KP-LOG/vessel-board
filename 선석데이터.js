@@ -3,14 +3,14 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-17T12:00",
+   "fetchedAt": "2026-12-17T13:00",
    "count": 66,
    "rows": [
     {
      "id": "HK-CLYH39",
      "terminal": "허치슨",
      "vvd": "CLYH39",
-     "voyage": "",
+     "voyage": "801E/802W",
      "berth": "1",
      "eta": "2026-12-17T10:00",
      "etd": "2026-12-18T09:00",
@@ -868,7 +868,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-17T12:00",
+   "fetchedAt": "2026-12-17T13:00",
    "count": 122,
    "rows": [
     {
@@ -895,7 +895,7 @@ window.BERTH_DATA = {
      "closing": "2026-12-16T17:00",
      "vessel": "HAKATA EXPRESS",
      "line": "HAS",
-     "state": "접안중"
+     "state": "작업완료"
     },
     {
      "id": "BP-SPCG-24",
@@ -947,7 +947,7 @@ window.BERTH_DATA = {
      "closing": "2026-12-16T19:00",
      "vessel": "KMTC POHANG",
      "line": "KMD",
-     "state": "예정"
+     "state": "접안중"
     },
     {
      "id": "BP-KKCN-1",
@@ -957,7 +957,7 @@ window.BERTH_DATA = {
      "berth": "7",
      "eta": "2026-12-17T17:00",
      "etd": "2026-12-18T16:00",
-     "closing": "2026-12-17T17:00",
+     "closing": "2026-12-17T12:00",
      "vessel": "KMTC CHENNAI",
      "line": "KMD",
      "state": "예정"
