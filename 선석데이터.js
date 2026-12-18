@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-18T08:31",
+   "fetchedAt": "2026-12-18T09:00",
    "count": 66,
    "rows": [
     {
@@ -868,7 +868,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-18T08:31",
+   "fetchedAt": "2026-12-18T09:00",
    "count": 127,
    "rows": [
     {
@@ -999,7 +999,7 @@ window.BERTH_DATA = {
      "closing": "2026-12-17T19:00",
      "vessel": "HEUNG-A SARAH",
      "line": "HAS",
-     "state": "예정"
+     "state": "접안중"
     },
     {
      "id": "BP-NBVY-10",
