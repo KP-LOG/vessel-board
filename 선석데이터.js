@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-18T16:00",
+   "fetchedAt": "2026-12-18T17:00",
    "count": 57,
    "rows": [
     {
@@ -751,7 +751,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-18T16:00",
+   "fetchedAt": "2026-12-18T17:00",
    "count": 122,
    "rows": [
     {
@@ -787,7 +787,7 @@ window.BERTH_DATA = {
      "voyage": "NSCL-38",
      "berth": "6",
      "eta": "2026-12-18T02:00",
-     "etd": "2026-12-18T19:00",
+     "etd": "2026-12-18T22:00",
      "closing": "2026-12-17T18:00",
      "vessel": "STAR CHALLENGER",
      "line": "NSL",
@@ -944,7 +944,7 @@ window.BERTH_DATA = {
      "berth": "3",
      "eta": "2026-12-18T22:00",
      "etd": "2026-12-19T17:00",
-     "closing": "2026-12-18T19:00",
+     "closing": "2026-12-18T16:00",
      "vessel": "DONGJIN VENUS",
      "line": "DJS",
      "state": "예정"
@@ -1035,7 +1035,7 @@ window.BERTH_DATA = {
      "berth": "8",
      "eta": "2026-12-19T08:00",
      "etd": "2026-12-20T08:00",
-     "closing": "2026-12-18T22:00",
+     "closing": "2026-12-18T16:00",
      "vessel": "ZHONG WAI YUN NINGBO",
      "line": "SNL",
      "state": "예정"
