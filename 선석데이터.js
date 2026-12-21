@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-21T08:26",
+   "fetchedAt": "2026-12-21T09:00",
    "count": 68,
    "rows": [
     {
@@ -894,7 +894,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-21T08:26",
+   "fetchedAt": "2026-12-21T09:00",
    "count": 119,
    "rows": [
     {
@@ -1496,6 +1496,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-PSDF-2",
+     "terminal": "감만",
+     "vvd": "PSDF-2",
+     "voyage": "PSDF-2",
+     "berth": "8",
+     "eta": "2026-12-24T18:00",
+     "etd": "2026-12-25T09:00",
+     "closing": "2026-12-24T08:00",
+     "vessel": "DONGJIN FORTUNE",
+     "line": "PAN",
+     "state": "예정"
+    },
+    {
      "id": "BP-PCNB-42",
      "terminal": "신선대",
      "vvd": "PCNB-42",
@@ -1613,19 +1626,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-PSDF-2",
-     "terminal": "감만",
-     "vvd": "PSDF-2",
-     "voyage": "PSDF-2",
-     "berth": "8",
-     "eta": "2026-12-25T03:00",
-     "etd": "2026-12-25T18:00",
-     "closing": "2026-12-24T17:00",
-     "vessel": "DONGJIN FORTUNE",
-     "line": "PAN",
-     "state": "예정"
-    },
-    {
      "id": "BP-ATSH-36",
      "terminal": "감만",
      "vvd": "ATSH-36",
@@ -1691,19 +1691,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-HPLK-12",
-     "terminal": "신선대",
-     "vvd": "HPLK-12",
-     "voyage": "HPLK-12",
-     "berth": "3",
-     "eta": "2026-12-25T10:00",
-     "etd": "2026-12-27T07:00",
-     "closing": "2026-12-25T00:00",
-     "vessel": "HAPPY LUCKY",
-     "line": "JJS",
-     "state": "예정"
-    },
-    {
      "id": "BP-DJVS-15",
      "terminal": "신선대",
      "vvd": "DJVS-15",
@@ -1714,6 +1701,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-25T01:00",
      "vessel": "DONGJIN VENUS",
      "line": "DJS",
+     "state": "예정"
+    },
+    {
+     "id": "BP-HPLK-12",
+     "terminal": "신선대",
+     "vvd": "HPLK-12",
+     "voyage": "HPLK-12",
+     "berth": "3",
+     "eta": "2026-12-25T12:00",
+     "etd": "2026-12-27T09:00",
+     "closing": "2026-12-25T02:00",
+     "vessel": "HAPPY LUCKY",
+     "line": "JJS",
      "state": "예정"
     },
     {
