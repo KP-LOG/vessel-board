@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-23T12:00",
+   "fetchedAt": "2026-12-23T13:00",
    "count": 59,
    "rows": [
     {
@@ -777,7 +777,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-23T12:00",
+   "fetchedAt": "2026-12-23T13:00",
    "count": 118,
    "rows": [
     {
@@ -830,7 +830,7 @@ window.BERTH_DATA = {
      "closing": "2026-12-22T18:00",
      "vessel": "POS SHANGHAI",
      "line": "POL",
-     "state": "예정"
+     "state": "접안중"
     },
     {
      "id": "BP-DPGL-8",
@@ -872,19 +872,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-PSUC-43",
-     "terminal": "감만",
-     "vvd": "PSUC-43",
-     "voyage": "PSUC-43",
-     "berth": "8",
-     "eta": "2026-12-23T20:00",
-     "etd": "2026-12-24T15:00",
-     "closing": "2026-12-22T18:00",
-     "vessel": "PANCON SUCCESS",
-     "line": "PCL",
-     "state": "예정"
-    },
-    {
      "id": "BP-MJEP-69",
      "terminal": "신선대",
      "vvd": "MJEP-69",
@@ -908,6 +895,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-23T14:00",
      "vessel": "KMTC PUSAN",
      "line": "KMD",
+     "state": "예정"
+    },
+    {
+     "id": "BP-PSUC-43",
+     "terminal": "감만",
+     "vvd": "PSUC-43",
+     "voyage": "PSUC-43",
+     "berth": "8",
+     "eta": "2026-12-24T00:00",
+     "etd": "2026-12-24T19:00",
+     "closing": "2026-12-22T18:00",
+     "vessel": "PANCON SUCCESS",
+     "line": "PCL",
      "state": "예정"
     },
     {
@@ -1041,19 +1041,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-JKTB-1",
-     "terminal": "감만",
-     "vvd": "JKTB-1",
-     "voyage": "JKTB-1",
-     "berth": "8",
-     "eta": "2026-12-24T17:00",
-     "etd": "2026-12-25T13:00",
-     "closing": "2026-12-24T07:00",
-     "vessel": "TS JAKARTA",
-     "line": "TSL",
-     "state": "예정"
-    },
-    {
      "id": "BP-YTTR-46",
      "terminal": "감만",
      "vvd": "YTTR-46",
@@ -1064,6 +1051,19 @@ window.BERTH_DATA = {
      "closing": "2026-12-24T10:00",
      "vessel": "YANGTZE TRADER",
      "line": "SKR",
+     "state": "예정"
+    },
+    {
+     "id": "BP-JKTB-1",
+     "terminal": "감만",
+     "vvd": "JKTB-1",
+     "voyage": "JKTB-1",
+     "berth": "8",
+     "eta": "2026-12-24T21:00",
+     "etd": "2026-12-25T17:00",
+     "closing": "2026-12-24T11:00",
+     "vessel": "TS JAKARTA",
+     "line": "TSL",
      "state": "예정"
     },
     {
