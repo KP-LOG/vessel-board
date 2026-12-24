@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-24T08:29",
+   "fetchedAt": "2026-12-24T09:00",
    "count": 59,
    "rows": [
     {
@@ -13,7 +13,7 @@ window.BERTH_DATA = {
      "voyage": "",
      "berth": "3",
      "eta": "2026-12-24T09:00",
-     "etd": "2026-12-25T04:00",
+     "etd": "2026-12-25T09:00",
      "closing": "2026-12-23T23:00",
      "vessel": "COSCO FOS",
      "line": "COH",
@@ -26,7 +26,7 @@ window.BERTH_DATA = {
      "voyage": "",
      "berth": "1",
      "eta": "2026-12-24T12:00",
-     "etd": "2026-12-25T06:00",
+     "etd": "2026-12-25T12:00",
      "closing": "2026-12-24T03:00",
      "vessel": "SONG YUN HE",
      "line": "COH",
@@ -64,9 +64,9 @@ window.BERTH_DATA = {
      "vvd": "KJXA24",
      "voyage": "",
      "berth": "3",
-     "eta": "2026-12-25T06:00",
-     "etd": "2026-12-25T22:00",
-     "closing": "2026-12-24T20:00",
+     "eta": "2026-12-25T11:00",
+     "etd": "2026-12-26T04:00",
+     "closing": "2026-12-25T01:00",
      "vessel": "JI XIANG",
      "line": "KMD",
      "state": "예정"
@@ -77,9 +77,9 @@ window.BERTH_DATA = {
      "vvd": "DJFD88",
      "voyage": "",
      "berth": "1",
-     "eta": "2026-12-25T07:00",
-     "etd": "2026-12-25T18:00",
-     "closing": "2026-12-24T21:00",
+     "eta": "2026-12-25T13:00",
+     "etd": "2026-12-26T00:00",
+     "closing": "2026-12-25T03:00",
      "vessel": "DONGJIN FIDES",
      "line": "DJS",
      "state": "예정"
@@ -103,9 +103,9 @@ window.BERTH_DATA = {
      "vvd": "KKJT08",
      "voyage": "",
      "berth": "1",
-     "eta": "2026-12-25T20:00",
-     "etd": "2026-12-26T22:00",
-     "closing": "2026-12-25T10:00",
+     "eta": "2026-12-26T02:00",
+     "etd": "2026-12-27T06:00",
+     "closing": "2026-12-25T16:00",
      "vessel": "KMTC JAKARTA",
      "line": "KMD",
      "state": "예정"
@@ -116,9 +116,9 @@ window.BERTH_DATA = {
      "vvd": "KZPL13",
      "voyage": "",
      "berth": "3",
-     "eta": "2026-12-25T23:00",
-     "etd": "2026-12-27T10:00",
-     "closing": "2026-12-25T13:00",
+     "eta": "2026-12-26T06:00",
+     "etd": "2026-12-27T12:00",
+     "closing": "2026-12-25T20:00",
      "vessel": "ZHONG GU PENG LAI",
      "line": "KMD",
      "state": "예정"
@@ -777,7 +777,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-24T08:29",
+   "fetchedAt": "2026-12-24T09:00",
    "count": 125,
    "rows": [
     {
@@ -890,7 +890,7 @@ window.BERTH_DATA = {
      "vvd": "NSVS-12",
      "voyage": "NSVS-12",
      "berth": "3",
-     "eta": "2026-12-24T16:00",
+     "eta": "2026-12-24T15:00",
      "etd": "2026-12-25T16:00",
      "closing": "2026-12-23T21:00",
      "vessel": "STARSHIP VENUS",
