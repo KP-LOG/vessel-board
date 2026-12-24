@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-24T12:00",
+   "fetchedAt": "2026-12-24T13:00",
    "count": 61,
    "rows": [
     {
@@ -803,7 +803,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-24T12:00",
+   "fetchedAt": "2026-12-24T13:00",
    "count": 130,
    "rows": [
     {
@@ -908,7 +908,7 @@ window.BERTH_DATA = {
      "closing": "2026-12-23T15:00",
      "vessel": "DONGJIN FORTUNE",
      "line": "PAN",
-     "state": "예정"
+     "state": "접안중"
     },
     {
      "id": "BP-NSVS-12",
@@ -921,7 +921,7 @@ window.BERTH_DATA = {
      "closing": "2026-12-23T21:00",
      "vessel": "STARSHIP VENUS",
      "line": "NSL",
-     "state": "예정"
+     "state": "접안중"
     },
     {
      "id": "BP-SWTD-27",
