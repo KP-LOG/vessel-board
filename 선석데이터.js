@@ -3,8 +3,8 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-28T15:00",
-   "count": 61,
+   "fetchedAt": "2026-12-28T16:00",
+   "count": 62,
    "rows": [
     {
      "id": "HK-EAPR19",
@@ -118,7 +118,7 @@ window.BERTH_DATA = {
      "berth": "감만1 A",
      "eta": "2026-12-29T00:00",
      "etd": "2026-12-29T17:00",
-     "closing": "2026-12-28T15:00",
+     "closing": "2026-12-28T23:00",
      "vessel": "JI XIANG",
      "line": "KMD",
      "state": "접안중"
@@ -618,6 +618,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "HK-CKAB02",
+     "terminal": "허치슨",
+     "vvd": "CKAB02",
+     "voyage": "",
+     "berth": "감만1 B",
+     "eta": "2027-01-05T08:00",
+     "etd": "2027-01-05T18:00",
+     "closing": "2027-01-04T22:00",
+     "vessel": "ATLANTIC BRIDGE",
+     "line": "CKL",
+     "state": "예정"
+    },
+    {
      "id": "HK-CLYH01",
      "terminal": "허치슨",
      "vvd": "CLYH01",
@@ -803,7 +816,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-28T15:00",
+   "fetchedAt": "2026-12-28T16:00",
    "count": 129,
    "rows": [
     {
@@ -826,7 +839,7 @@ window.BERTH_DATA = {
      "voyage": "UKBB-19",
      "berth": "8",
      "eta": "2026-12-28T04:00",
-     "etd": "2026-12-28T18:00",
+     "etd": "2026-12-28T19:00",
      "closing": "2026-12-26T18:00",
      "vessel": "TS KOBE",
      "line": "TSL",
@@ -904,7 +917,7 @@ window.BERTH_DATA = {
      "voyage": "SKNT-40",
      "berth": "1",
      "eta": "2026-12-28T11:00",
-     "etd": "2026-12-28T21:00",
+     "etd": "2026-12-28T22:00",
      "closing": "2026-12-28T01:00",
      "vessel": "SINOKOR NIIGATA",
      "line": "SKR",
@@ -934,7 +947,7 @@ window.BERTH_DATA = {
      "closing": "2026-12-28T16:00",
      "vessel": "PACIFIC BEIJING",
      "line": "SKR",
-     "state": "예정"
+     "state": "접안중"
     },
     {
      "id": "BP-KSFS-41",
@@ -944,7 +957,7 @@ window.BERTH_DATA = {
      "berth": "4",
      "eta": "2026-12-28T20:00",
      "etd": "2026-12-29T13:00",
-     "closing": "2026-12-28T19:00",
+     "closing": "2026-12-28T15:00",
      "vessel": "SUNNY FREESIA",
      "line": "KMD",
      "state": "예정"
@@ -963,19 +976,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-ZWYS-48",
-     "terminal": "감만",
-     "vvd": "ZWYS-48",
-     "voyage": "ZWYS-48",
-     "berth": "8",
-     "eta": "2026-12-28T20:00",
-     "etd": "2026-12-29T18:00",
-     "closing": "2026-12-27T13:00",
-     "vessel": "ZHONG WAI YUN SHENZHEN",
-     "line": "SNL",
-     "state": "예정"
-    },
-    {
      "id": "BP-HSWH-63",
      "terminal": "신선대",
      "vvd": "HSWH-63",
@@ -989,12 +989,25 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-ZWYS-48",
+     "terminal": "감만",
+     "vvd": "ZWYS-48",
+     "voyage": "ZWYS-48",
+     "berth": "8",
+     "eta": "2026-12-28T21:00",
+     "etd": "2026-12-29T18:00",
+     "closing": "2026-12-27T13:00",
+     "vessel": "ZHONG WAI YUN SHENZHEN",
+     "line": "SNL",
+     "state": "예정"
+    },
+    {
      "id": "BP-PCBS-52",
      "terminal": "신선대",
      "vvd": "PCBS-52",
      "voyage": "PCBS-52",
      "berth": "1",
-     "eta": "2026-12-28T23:00",
+     "eta": "2026-12-29T00:00",
      "etd": "2026-12-29T21:00",
      "closing": "2026-12-27T23:00",
      "vessel": "PACIFIC BUSAN",
@@ -1730,19 +1743,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-ISPR-1",
-     "terminal": "감만",
-     "vvd": "ISPR-1",
-     "voyage": "ISPR-1",
-     "berth": "6",
-     "eta": "2027-01-02T00:00",
-     "etd": "2027-01-03T07:00",
-     "closing": "2027-01-01T14:00",
-     "vessel": "INTERASIA INSPIRATION",
-     "line": "IAL",
-     "state": "예정"
-    },
-    {
      "id": "BP-W325-1",
      "terminal": "감만",
      "vvd": "W325-1",
@@ -2234,6 +2234,19 @@ window.BERTH_DATA = {
      "closing": "2027-01-04T07:00",
      "vessel": "NADI CHIEF",
      "line": "WSL",
+     "state": "예정"
+    },
+    {
+     "id": "BP-ISPR-1",
+     "terminal": "감만",
+     "vvd": "ISPR-1",
+     "voyage": "ISPR-1",
+     "berth": "6",
+     "eta": "2027-01-04T19:00",
+     "etd": "2027-01-06T02:00",
+     "closing": "2027-01-04T09:00",
+     "vessel": "INTERASIA INSPIRATION",
+     "line": "IAL",
      "state": "예정"
     },
     {
