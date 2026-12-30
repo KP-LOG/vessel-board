@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-30T12:00",
+   "fetchedAt": "2026-12-30T13:00",
    "count": 62,
    "rows": [
     {
@@ -78,7 +78,7 @@ window.BERTH_DATA = {
      "voyage": "",
      "berth": "2",
      "eta": "2026-12-31T04:00",
-     "etd": "2026-12-31T21:00",
+     "etd": "2027-01-01T00:00",
      "closing": "2026-12-30T18:00",
      "vessel": "SM JAKARTA",
      "line": "SML",
@@ -816,7 +816,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-30T12:00",
+   "fetchedAt": "2026-12-30T13:00",
    "count": 116,
    "rows": [
     {
