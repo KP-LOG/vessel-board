@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-30T08:27",
+   "fetchedAt": "2026-12-30T09:00",
    "count": 63,
    "rows": [
     {
@@ -829,7 +829,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-30T08:27",
+   "fetchedAt": "2026-12-30T09:00",
    "count": 121,
    "rows": [
     {
@@ -956,8 +956,8 @@ window.BERTH_DATA = {
      "voyage": "KSVD-31",
      "berth": "3",
      "eta": "2026-12-30T18:00",
-     "etd": "2026-12-31T20:00",
-     "closing": "2026-12-30T08:00",
+     "etd": "2026-12-31T18:00",
+     "closing": "2026-12-30T15:00",
      "vessel": "SUNNY LAVENDER",
      "line": "KMD",
      "state": "예정"
@@ -969,7 +969,7 @@ window.BERTH_DATA = {
      "voyage": "SWRG-17",
      "berth": "4",
      "eta": "2026-12-30T18:00",
-     "etd": "2027-01-01T00:00",
+     "etd": "2026-12-31T23:00",
      "closing": "2026-12-29T19:00",
      "vessel": "SAWASDEE RIGEL",
      "line": "SKR",
@@ -1007,9 +1007,9 @@ window.BERTH_DATA = {
      "vvd": "HHAB-17",
      "voyage": "HHAB-17",
      "berth": "5",
-     "eta": "2026-12-31T01:00",
+     "eta": "2026-12-31T00:00",
      "etd": "2027-01-01T12:00",
-     "closing": "2026-12-30T15:00",
+     "closing": "2026-12-30T14:00",
      "vessel": "HEUNG-A BANGKOK",
      "line": "HAS",
      "state": "예정"
@@ -1132,6 +1132,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-HKEP-1",
+     "terminal": "신선대",
+     "vvd": "HKEP-1",
+     "voyage": "HKEP-1",
+     "berth": "4",
+     "eta": "2027-01-01T00:00",
+     "etd": "2027-01-01T11:00",
+     "closing": "2026-12-31T14:00",
+     "vessel": "HAKATA EXPRESS",
+     "line": "HAS",
+     "state": "예정"
+    },
+    {
      "id": "BP-NSEP-1",
      "terminal": "신선대",
      "vvd": "NSEP-1",
@@ -1145,27 +1158,14 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-HKEP-1",
-     "terminal": "신선대",
-     "vvd": "HKEP-1",
-     "voyage": "HKEP-1",
-     "berth": "4",
-     "eta": "2027-01-01T01:00",
-     "etd": "2027-01-01T11:00",
-     "closing": "2026-12-31T15:00",
-     "vessel": "HAKATA EXPRESS",
-     "line": "HAS",
-     "state": "예정"
-    },
-    {
      "id": "BP-SBVG-1",
      "terminal": "신선대",
      "vvd": "SBVG-1",
      "voyage": "SBVG-1",
      "berth": "3",
-     "eta": "2027-01-01T02:00",
+     "eta": "2027-01-01T01:00",
      "etd": "2027-01-02T08:00",
-     "closing": "2026-12-31T16:00",
+     "closing": "2026-12-31T15:00",
      "vessel": "SURABAYA VOYAGER",
      "line": "SKR",
      "state": "예정"
