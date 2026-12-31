@@ -3,7 +3,7 @@ window.BERTH_DATA = {
  "sources": {
   "HKTL": {
    "label": "허치슨",
-   "fetchedAt": "2026-12-31T12:00",
+   "fetchedAt": "2026-12-31T13:00",
    "count": 66,
    "rows": [
     {
@@ -868,7 +868,7 @@ window.BERTH_DATA = {
   },
   "BPT": {
    "label": "신선대·감만",
-   "fetchedAt": "2026-12-31T12:00",
+   "fetchedAt": "2026-12-31T13:00",
    "count": 113,
    "rows": [
     {
@@ -918,7 +918,7 @@ window.BERTH_DATA = {
      "berth": "2",
      "eta": "2026-12-31T09:00",
      "etd": "2027-01-01T12:00",
-     "closing": "2026-12-31T12:00",
+     "closing": "2026-12-31T19:00",
      "vessel": "HONOR GLORY",
      "line": "NSL",
      "state": "접안중"
@@ -956,7 +956,7 @@ window.BERTH_DATA = {
      "voyage": "GNZA-10",
      "berth": "8",
      "eta": "2026-12-31T15:00",
-     "etd": "2027-01-01T08:00",
+     "etd": "2027-01-01T09:00",
      "closing": "2026-12-30T22:00",
      "vessel": "TS GUANGZHOU",
      "line": "TSL",
@@ -1021,7 +1021,7 @@ window.BERTH_DATA = {
      "voyage": "JIOY-1",
      "berth": "6",
      "eta": "2027-01-01T01:00",
-     "etd": "2027-01-01T17:00",
+     "etd": "2027-01-01T18:00",
      "closing": "2026-12-31T10:00",
      "vessel": "JI YONG",
      "line": "POL",
@@ -1098,9 +1098,9 @@ window.BERTH_DATA = {
      "vvd": "EAOS-1",
      "voyage": "EAOS-1",
      "berth": "8",
-     "eta": "2027-01-01T10:00",
-     "etd": "2027-01-02T14:00",
-     "closing": "2027-01-01T00:00",
+     "eta": "2027-01-01T11:00",
+     "etd": "2027-01-02T11:00",
+     "closing": "2027-01-01T01:00",
      "vessel": "EASLINE OSAKA",
      "line": "EAS",
      "state": "예정"
@@ -1112,7 +1112,7 @@ window.BERTH_DATA = {
      "voyage": "EHLA-1",
      "berth": "7",
      "eta": "2027-01-01T12:00",
-     "etd": "2027-01-02T05:00",
+     "etd": "2027-01-02T06:00",
      "closing": "2026-12-31T10:00",
      "vessel": "ESL KABIR",
      "line": "ESL",
@@ -1145,19 +1145,6 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
-     "id": "BP-PSUC-1",
-     "terminal": "감만",
-     "vvd": "PSUC-1",
-     "voyage": "PSUC-1",
-     "berth": "6",
-     "eta": "2027-01-01T18:00",
-     "etd": "2027-01-02T20:00",
-     "closing": "2027-01-01T03:00",
-     "vessel": "PANCON SUCCESS",
-     "line": "PCL",
-     "state": "예정"
-    },
-    {
      "id": "BP-SKNT-1",
      "terminal": "신선대",
      "vvd": "SKNT-1",
@@ -1171,13 +1158,26 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-PSUC-1",
+     "terminal": "감만",
+     "vvd": "PSUC-1",
+     "voyage": "PSUC-1",
+     "berth": "6",
+     "eta": "2027-01-01T19:00",
+     "etd": "2027-01-02T16:00",
+     "closing": "2027-01-01T03:00",
+     "vessel": "PANCON SUCCESS",
+     "line": "PCL",
+     "state": "예정"
+    },
+    {
      "id": "BP-SPCG-1",
      "terminal": "감만",
      "vvd": "SPCG-1",
      "voyage": "SPCG-1",
      "berth": "6",
      "eta": "2027-01-01T23:00",
-     "etd": "2027-01-02T11:00",
+     "etd": "2027-01-02T14:00",
      "closing": "2027-01-01T13:00",
      "vessel": "POS GUANGZHOU",
      "line": "POL",
@@ -1194,19 +1194,6 @@ window.BERTH_DATA = {
      "closing": "2027-01-01T20:00",
      "vessel": "PEGASUS GLORY",
      "line": "DYS",
-     "state": "예정"
-    },
-    {
-     "id": "BP-W325-1",
-     "terminal": "감만",
-     "vvd": "W325-1",
-     "voyage": "W325-1",
-     "berth": "7",
-     "eta": "2027-01-02T06:00",
-     "etd": "2027-01-03T07:00",
-     "closing": "2027-01-01T20:00",
-     "vessel": "WAN HAI 325",
-     "line": "WHL",
      "state": "예정"
     },
     {
@@ -1236,6 +1223,19 @@ window.BERTH_DATA = {
      "state": "예정"
     },
     {
+     "id": "BP-W325-1",
+     "terminal": "감만",
+     "vvd": "W325-1",
+     "voyage": "W325-1",
+     "berth": "7",
+     "eta": "2027-01-02T08:00",
+     "etd": "2027-01-03T07:00",
+     "closing": "2027-01-01T22:00",
+     "vessel": "WAN HAI 325",
+     "line": "WHL",
+     "state": "예정"
+    },
+    {
      "id": "BP-HAXM-1",
      "terminal": "신선대",
      "vvd": "HAXM-1",
@@ -1255,7 +1255,7 @@ window.BERTH_DATA = {
      "voyage": "STDL-1",
      "berth": "8",
      "eta": "2027-01-02T11:00",
-     "etd": "2027-01-03T01:00",
+     "etd": "2027-01-02T20:00",
      "closing": "2027-01-02T01:00",
      "vessel": "SITC DALIAN",
      "line": "SIT",
